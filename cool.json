@@ -1,0 +1,64 @@
+{
+"name": "Hydra – Insanely Large Community Sources (Full)",
+"description": "Full list with all sources, mirrors, and legacy links",
+"sources": [
+{ "url": "https://hydralinks.cloud/sources/fitgirl.json" },
+{ "url": "https://raw.githubusercontent.com/ArnamentGames/HydraLinks/main/fitgirl.json" },
+{ "url": "https://raw.githubusercontent.com/hydra-community/fitgirl/main/source.json" },
+
+{ "url": "https://hydralinks.cloud/sources/dodi.json" },
+{ "url": "https://raw.githubusercontent.com/ArnamentGames/HydraLinks/main/dodi.json" },
+{ "url": "https://raw.githubusercontent.com/hydra-links/dodi/main/dodi.json" },
+
+{ "url": "https://hydralinks.cloud/sources/xatab.json" },
+{ "url": "https://raw.githubusercontent.com/ArnamentGames/HydraLinks/main/xatab.json" },
+{ "url": "https://raw.githubusercontent.com/legacy-hydra/xatab/source.json" },
+
+{ "url": "https://hydralinks.cloud/sources/kaoskrew.json" },
+{ "url": "https://raw.githubusercontent.com/ArnamentGames/HydraLinks/main/kaoskrew.json" },
+
+{ "url": "https://hydralinks.cloud/sources/tinyrepacks.json" },
+{ "url": "https://raw.githubusercontent.com/ArnamentGames/HydraLinks/main/tinyrepacks.json" },
+
+{ "url": "https://hydralinks.cloud/sources/onlinefix.json" },
+{ "url": "https://raw.githubusercontent.com/ArnamentGames/HydraLinks/main/onlinefix.json" },
+{ "url": "https://raw.githubusercontent.com/sarckov/hydra-links./main/onlinefix.json" },
+
+{ "url": "https://hydralinks.cloud/sources/steamrip.json" },
+{ "url": "https://raw.githubusercontent.com/ArnamentGames/HydraLinks/main/steamrip.json" },
+{ "url": "https://raw.githubusercontent.com/ArnamentGames/HydraLinks/main/steamrip-software.json" },
+
+{ "url": "https://hydralinks.cloud/sources/gog.json" },
+{ "url": "https://raw.githubusercontent.com/ArnamentGames/HydraLinks/main/gog.json" },
+
+{ "url": "https://hydralinks.cloud/sources/atop-games.json" },
+{ "url": "https://hydralinks.cloud/sources/repack-games.json" },
+
+{ "url": "https://raw.githubusercontent.com/KekitU/rutracker-hydra-links/main/all_categories.json" },
+{ "url": "https://raw.githubusercontent.com/KekitU/rutracker-hydra-links/main/games.json" },
+{ "url": "https://raw.githubusercontent.com/KekitU/rutracker-hydra-links/main/software.json" },
+
+{ "url": "https://raw.githubusercontent.com/ertila007/ErtilaRepo.json/main/ErtilaRepo.json" },
+{ "url": "https://raw.githubusercontent.com/ertila007/ErtilaRepo.json/main/Ertilado%20Extremo.json" },
+{ "url": "https://raw.githubusercontent.com/ertila007/ErtilaRepo.json/main/AnkerGames.json" },
+{ "url": "https://raw.githubusercontent.com/ertila007/ErtilaRepo.json/main/LinuxRulez!.json" },
+
+{ "url": "https://hydrasources.su/rutor.json" },
+{ "url": "https://hydrasources.su/nnmclub.json" },
+{ "url": "https://hydrasources.su/freetp.json" },
+{ "url": "https://hydrasources.su/thelastgame.json" },
+
+{ "url": "https://raw.githubusercontent.com/PoBruno/Hydra-List/main/Example.json" },
+{ "url": "https://raw.githubusercontent.com/PoBruno/Hydra-List/main/lista_downloads.json" },
+
+{ "url": "https://raw.githubusercontent.com/old-hydra/repos/main/2019.json" },
+{ "url": "https://raw.githubusercontent.com/old-hydra/repos/main/2020.json" },
+{ "url": "https://raw.githubusercontent.com/hydra-dumps/alpha/main/sources.json" },
+{ "url": "https://raw.githubusercontent.com/hydra-dumps/beta/main/sources.json" },
+
+{ "url": "https://example.com/hydra/source1.json" },
+{ "url": "https://example.net/hydra/source2.json" },
+{ "url": "https://nowhere.local/hydra.json" }
+
+]
+}
